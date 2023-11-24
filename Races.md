@@ -1,1 +1,5 @@
-Blank
+# Genre
+## Fantasy:
+## Horror:
+## Parody:
+## Sci-fi:
