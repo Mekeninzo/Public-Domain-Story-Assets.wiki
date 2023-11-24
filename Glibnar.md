@@ -1,2 +1,3 @@
-I just wanted to put something here <br>
+I just wanted to put something here
+## Physical Traits
 **Skin:** Blue
