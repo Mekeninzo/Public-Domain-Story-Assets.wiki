@@ -3,3 +3,4 @@
 ## → [Locations](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Locations)
 ## → [Objects](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Objects)
 ## → [Organizations](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Organizations)
+## → [Races](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Races)
