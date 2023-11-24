@@ -1,7 +1,10 @@
+![](https://github.com/Mekeninzo/Public-Domain-Story-Assets/blob/main/Buck%20Morris%20-%20AI%20Generated.png)
 > Creator: Mekeninzo
 
 > [!NOTE]
 > Parody of Chuck Norris
+
+
 ## Physical Traits
 **Age:** ???<br> 
 **Sex:** Male<br>
