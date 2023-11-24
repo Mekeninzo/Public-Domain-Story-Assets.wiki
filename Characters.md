@@ -1,4 +1,3 @@
-# Genre
 ## Fantasy:
 ## Horror:
 ## Parody:
