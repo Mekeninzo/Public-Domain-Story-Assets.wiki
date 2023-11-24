@@ -1,2 +1,4 @@
 * [Home](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki)
 * [Characters](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Characters)
+* [Locations](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Locations)
+* 
