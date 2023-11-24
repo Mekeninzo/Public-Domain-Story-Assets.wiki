@@ -5,11 +5,11 @@
 ## Physical Traits
 **Age:** ???<br> 
 **Sex:** Male<br>
-**Build:** Muscular<br> 
 **Skin:** Caucasian <br> 
 **Eyes:** Blue<br> 
 **Hair:** Mullet / Reddish-Brown<br> 
-**Facial Hair:** Full Beard / Reddish-Brown<br> 
+**Facial Hair:** Full Beard / Reddish-Brown<br>
+**Build:** Muscular<br> 
 ## Details
 An indestructible force of nature that can do anything, no matter how impossible the task. No one knows where he came from, but rumors spread in whispers claim he has existed since the dawn of time.
 ## Facts
