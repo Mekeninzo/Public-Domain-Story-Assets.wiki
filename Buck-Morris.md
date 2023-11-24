@@ -18,4 +18,4 @@ An indestructible force of nature that can do anything, no matter how impossible
 ## Facts
 * Buck Morris's tears cure cancer. Too bad Buck Morris never cries.
 * Buck Morris once pulled the pin out of a hand grenade, threw it and killed fifty people; Then it exploded.
-* Once a cobra bit Buck Morris' leg. After five days of excruciating pain, the cobra died.
+* Once a cobra bit Buck Morris' leg; After five days of excruciating pain, the cobra died.
