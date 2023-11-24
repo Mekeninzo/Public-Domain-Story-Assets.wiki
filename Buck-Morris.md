@@ -3,13 +3,13 @@
 > [!NOTE]
 > Parody of Chuck Norris
 ## Physical Traits
-Age: ???<br> 
-Sex: Male<br> 
-Hair:<br> 
-Facial Hair:<br> 
-Eyes:<br> 
-Skin: Caucasian <br> 
-Build: Muscular<br> 
+**Age:** ???<br> 
+**Sex:** Male<br> 
+**Hair:** Mullet / Reddish-Brown<br> 
+**Facial Hair:** Full Beard / Reddish-Brown<br> 
+**Eyes:** Blue<br> 
+**Skin:** Caucasian <br> 
+**Build:** Muscular<br> 
 ## Details
 An indestructible force of nature that can do anything, no matter how impossible the task. No one knows where he came from, but rumors spread in whispers claim he has existed since the dawn of time.
 ## Facts
