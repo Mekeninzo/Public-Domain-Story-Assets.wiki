@@ -1,4 +1,4 @@
-## Fantasy:
-## Horror:
-## Parody:
-## Sci-fi:
+## Fantasy
+## Horror
+## Parody
+## Sci-fi
