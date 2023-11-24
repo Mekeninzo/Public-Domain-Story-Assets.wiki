@@ -1,0 +1,2 @@
+## Details
+A technology / pharmaceutical 
