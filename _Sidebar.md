@@ -1,3 +1,3 @@
-[Home](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki)
+* [Home](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki)
 
-[Characters](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Characters)
+* [Characters](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Characters)
