@@ -1,3 +1,5 @@
+![](https://github.com/Mekeninzo/Public-Domain-Story-Assets/blob/main/20231124_143931.jpg)
+
 ## Details
 A dimension that is connected to every other dimension / universe. All information from every dimension / universe naturally flows to this one; All that is forgotten is never truly lost.
 
