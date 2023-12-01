@@ -16,5 +16,6 @@ If you look within the deepest parts of the company, you will find that their ma
 
 ### Ultra Juice
 - Made with 100% genetically modified super fruits
+- Replaces a single meal
 - Very nutritious
 - Relieves fatigue and burns 10g of fat
