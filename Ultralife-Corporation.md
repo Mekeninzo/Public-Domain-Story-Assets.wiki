@@ -26,5 +26,5 @@ If you look within the deepest parts of the company, you will find that their ma
 - Protects toes from falling objects
 
 ### Pain Assassin
-- Takes away all pain
+- Pills that take away all pain
 - Toughens skin and bone cell structure to the point knives and bullets cannot pierce it
