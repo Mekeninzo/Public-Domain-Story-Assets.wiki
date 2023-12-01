@@ -4,3 +4,5 @@ Bringing you a better tomorrow.
 A technology / pharmaceutical company that pushes reality to the limit. They create cutting edge technology that benefits the everyday family. Most families use at least one or two products produced by Ultralife on a daily basis. The company is popular enough that it is a household name.
 
 If you look within the deepest parts of the company, you will find that their main goal is obtaining immortality using any means necessary. Plenty of human experiments have been conducted in secret, which has resulted in the creation of zombies at one facility.
+
+## Products
