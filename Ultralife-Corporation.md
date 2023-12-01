@@ -19,3 +19,12 @@ If you look within the deepest parts of the company, you will find that their ma
 - Replaces a single meal
 - Very nutritious
 - Relieves fatigue and burns 10g of fat
+
+### Sonic Sneakers
+- Makes you run faster and jump higher
+- Cannot be destroyed or worn down
+- Protects toes from falling objects
+
+### Pain Killer
+- Takes away all pain
+- Toughens skin and bone cell structure to the point knives and bullets cannot pierce it
