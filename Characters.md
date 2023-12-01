@@ -1,4 +1,5 @@
 ## Fantasy
+### [https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Camilla-the-Vampire-Countess](Camilla the Vampire Countess)
 ## Horror
 ## Parody
 ### [Buck Morris](https://github.com/Mekeninzo/Public-Domain-Story-Assets/wiki/Buck-Morris)
