@@ -8,3 +8,13 @@ A technology / pharmaceutical company that pushes reality to the limit. They cre
 If you look within the deepest parts of the company, you will find that their main goal is obtaining immortality using any means necessary. Plenty of human experiments have been conducted in secret, which has resulted in the creation of zombies at one facility.
 
 ## Products
+
+### Life Soda
+- Contains added vitamins and minerals for health
+- Heals wounds and makes you slightly younger
+- Contains no sugar or flavouring; however, added ingredients trick your brain into thinking it's flavoured
+
+### Ultra Juice
+- Made with 100% genetically modified super fruits
+- Very nutritious
+- Relieves fatigue and burns 10g of fat
