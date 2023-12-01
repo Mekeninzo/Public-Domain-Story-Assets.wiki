@@ -14,12 +14,6 @@ If you look within the deepest parts of the company, you will find that their ma
 - Heals wounds and makes you slightly younger
 - Contains no sugar or flavouring; however, added ingredients trick your brain into thinking it's flavoured
 
-### Ultra Juice
-- Made with 100% genetically modified super fruits
-- Replaces a single meal
-- Very nutritious
-- Relieves fatigue and burns 10g of fat
-
 ### Pain Assassin
 - Pills that take away all pain
 - Toughens skin and bone cell structure to the point knives and bullets cannot pierce it
@@ -28,3 +22,9 @@ If you look within the deepest parts of the company, you will find that their ma
 - Makes you run faster and jump higher
 - Cannot be destroyed or worn down
 - Protects toes from falling objects
+
+### Ultra Juice
+- Made with 100% genetically modified super fruits
+- Replaces a single meal
+- Very nutritious
+- Relieves fatigue and burns 10g of fat
