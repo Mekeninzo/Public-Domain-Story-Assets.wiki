@@ -6,7 +6,7 @@
 **Skin:** Pale White<br> 
 **Eyes:** Red<br>
 **Hair:** Green<br> 
-**Build:** <br>
+**Build:** Busty<br>
 **Wings** Black frame with Red
 
 ## Details
